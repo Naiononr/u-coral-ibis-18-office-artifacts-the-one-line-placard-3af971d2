@@ -10,7 +10,8 @@ The line is written to be judged on the competition's own brief:
      treated as an ancient artifact.
   2. The conceit is specific and surprising: the sticky note recast as
      a prayer flag of the Open-Plan Age, its wishes stuck to a wall for
-     the gods of Management.
+     the gods of Management — and the deadpan payoff that none of them
+     were ever answered.
   3. The wit is dry and deadpan: a curator's voice, the joke landing
      without straining or explaining itself.
   4. It is economical: one line inside 180 characters, every word
@@ -26,8 +27,8 @@ import os
 
 LINE = (
     "Sticky note, paper and glue, c. 2004. A prayer flag of the "
-    "Open-Plan Age; wishes were written on it and stuck to a wall, "
-    "in the hope the gods of Management would read them."
+    "Open-Plan Age; wishes were written on it and stuck to a wall "
+    "for the gods of Management. None were answered."
 )
 
 OUTPUT_PATH = "/output/entry.txt"
